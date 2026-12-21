@@ -1,0 +1,2682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Welcome to Mini D-Mart – Your Everyday Shopping Destination. Shop groceries, fresh products, household essentials, healthcare products and enjoy exciting anniversary offers.">
+<meta name="theme-color" content="#3E2723">
+<title>MINI D-MART | Your Everyday Shopping Destination</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+:root {
+    --cream: #F5EBD7;
+    --brown: #795548;
+    --coffee: #3E2723;
+    --gold: #C5A059;
+    --olive: #68764A;
+    --beige: #E8D8BE;
+    --white: #fffdf8;
+    --shadow: 0 8px 25px rgba(62,39,35,.12);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--coffee);
+    overflow-x: hidden;
+}
+
+h1,h2,h3,h4 {
+    font-family: 'Playfair Display', serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section {
+    padding: 85px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title span {
+    color: var(--gold);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.section-title h2 {
+    font-size: clamp(28px,4vw,43px);
+    margin: 12px 0;
+}
+
+.section-title p {
+    max-width: 700px;
+    margin: auto;
+    color: #76665c;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--coffee);
+    padding: 14px 25px;
+    border-radius: 5px;
+    font-weight: 800;
+    border: 2px solid var(--gold);
+    transition: .3s;
+}
+
+.btn:hover {
+    background: transparent;
+    color: var(--gold);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    color: white;
+    border-color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--coffee);
+}
+
+/* TOP BAR */
+
+.topbar {
+    background: var(--coffee);
+    color: var(--cream);
+    padding: 10px 5%;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    font-size: 12px;
+}
+
+/* NAVIGATION */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: var(--white);
+    box-shadow: var(--shadow);
+}
+
+.navbar {
+    width: 92%;
+    max-width: 1350px;
+    margin: auto;
+    min-height: 78px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.logo i {
+    background: var(--gold);
+    padding: 12px;
+    border-radius: 50%;
+}
+
+.logo small {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    color: var(--brown);
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 12px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.menu-btn {
+    display: none;
+    background: var(--coffee);
+    color: white;
+    border: none;
+    font-size: 22px;
+    padding: 9px 12px;
+    border-radius: 5px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    background:
+    linear-gradient(90deg,rgba(35,20,15,.88),rgba(35,20,15,.35)),
+    url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=2000&q=85') center/cover;
+    color: white;
+}
+
+.hero-content {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    animation: slideUp 1s ease;
+}
+
+.hero-content span {
+    color: var(--gold);
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.hero h1 {
+    font-size: clamp(42px,7vw,78px);
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.hero p {
+    max-width: 650px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+    color: #f5e9da;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* ANNOUNCEMENT */
+
+.announcement {
+    background: var(--gold);
+    padding: 14px;
+    text-align: center;
+    font-weight: 800;
+    color: var(--coffee);
+}
+
+.announcement i {
+    margin-right: 8px;
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.about-image {
+    position: relative;
+}
+
+.about-image img {
+    height: 430px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.about-badge {
+    position: absolute;
+    bottom: -20px;
+    right: -15px;
+    background: var(--gold);
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 800;
+}
+
+.about-text h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    line-height: 1.9;
+    margin-bottom: 18px;
+    color: #75645b;
+}
+
+.about-points {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.about-points div {
+    font-weight: 700;
+}
+
+.about-points i {
+    color: var(--olive);
+    margin-right: 8px;
+}
+
+/* PRODUCTS */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 22px;
+}
+
+.product-card {
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: .4s;
+}
+
+.product-card:hover {
+    transform: translateY(-9px);
+}
+
+.product-card img {
+    height: 190px;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.product-card:hover img {
+    transform: scale(1.07);
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-info h3 {
+    font-size: 20px;
+    margin-bottom: 9px;
+}
+
+.product-info p {
+    font-size: 13px;
+    color: #796b60;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.text-link {
+    color: var(--olive);
+    font-weight: 800;
+    font-size: 13px;
+}
+
+/* HEALTHCARE */
+
+.health-section {
+    background: #fffdf8;
+}
+
+.health-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.health-intro img {
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.health-intro p {
+    line-height: 1.9;
+    color: #796b60;
+    margin: 15px 0;
+}
+
+.health-grid {
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 15px;
+}
+
+.health-card {
+    padding: 25px 12px;
+    background: var(--cream);
+    border-radius: 10px;
+    text-align: center;
+    transition: .3s;
+}
+
+.health-card:hover {
+    background: var(--olive);
+    color: white;
+    transform: translateY(-5px);
+}
+
+.health-card i {
+    font-size: 32px;
+    color: var(--olive);
+    margin-bottom: 13px;
+}
+
+.health-card:hover i {
+    color: var(--gold);
+}
+
+.health-card h3 {
+    font-size: 16px;
+}
+
+/* FEATURES */
+
+.feature-section {
+    background: var(--beige);
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.feature-card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    transition: .3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+}
+
+.feature-card i {
+    font-size: 35px;
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    font-size: 14px;
+    color: #796b60;
+    line-height: 1.7;
+}
+
+/* NUMBER ONE */
+
+.number-one {
+    background:
+    linear-gradient(rgba(62,39,35,.93),rgba(62,39,35,.94)),
+    url('https://images.unsplash.com/photo-1604719312566-8912e9c8a213?auto=format&fit=crop&w=1600&q=85') center/cover;
+    color: white;
+}
+
+.number-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.number-badge {
+    width: 250px;
+    height: 250px;
+    border: 8px solid var(--gold);
+    border-radius: 50%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--gold);
+    box-shadow: 0 0 35px rgba(197,160,89,.3);
+}
+
+.number-badge strong {
+    font-size: 110px;
+    line-height: 1;
+}
+
+.number-badge span {
+    letter-spacing: 4px;
+    font-weight: 800;
+}
+
+.number-content h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    color: var(--gold);
+}
+
+.number-content p {
+    line-height: 1.9;
+    color: #e5d6c4;
+}
+
+.number-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.number-features div {
+    border: 1px solid rgba(197,160,89,.4);
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.number-features i {
+    color: var(--gold);
+    margin-right: 8px;
+}
+
+/* STATISTICS */
+
+.stats-section {
+    background: var(--beige);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background: var(--white);
+    text-align: center;
+    padding: 35px 15px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.stat-card i {
+    font-size: 32px;
+    color: var(--gold);
+}
+
+.stat-card h3 {
+    font-size: 37px;
+    margin: 15px 0 5px;
+    color: var(--olive);
+}
+
+.stat-card p {
+    font-weight: 700;
+}
+
+.demo-note {
+    text-align: center;
+    font-size: 12px;
+    color: #796b60;
+    margin-top: 20px;
+}
+
+/* ANNIVERSARY */
+
+.anniversary {
+    background:
+    linear-gradient(rgba(45,24,15,.88),rgba(45,24,15,.92)),
+    url('https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=1800&q=85') center/cover;
+    color: white;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.anniversary .section-title h2 {
+    color: var(--gold);
+}
+
+.anniversary-badge {
+    width: 250px;
+    height: 250px;
+    border: 7px double var(--gold);
+    border-radius: 50%;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: rgba(197,160,89,.12);
+}
+
+.anniversary-badge strong {
+    font-family: 'Playfair Display';
+    font-size: 100px;
+    color: var(--gold);
+    line-height: 1;
+}
+
+.anniversary-badge span {
+    font-weight: 800;
+    letter-spacing: 5px;
+}
+
+.anniversary-description {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.9;
+    color: #eee0cf;
+}
+
+.anniversary-points {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 35px 0;
+}
+
+.anniversary-points div {
+    padding: 17px;
+    border: 1px solid var(--gold);
+    border-radius: 8px;
+    color: var(--gold);
+    font-weight: 700;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.countdown div {
+    background: var(--gold);
+    color: var(--coffee);
+    padding: 18px;
+    min-width: 85px;
+    border-radius: 8px;
+}
+
+.countdown strong {
+    display: block;
+    font-size: 28px;
+}
+
+.countdown small {
+    font-weight: 800;
+}
+
+/* OFFERS */
+
+.offers {
+    background: var(--cream);
+}
+
+.offer-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.offer-card {
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+    box-shadow: var(--shadow);
+    transition: .3s;
+}
+
+.offer-card:hover {
+    transform: translateY(-8px);
+}
+
+.offer-card img {
+    height: 190px;
+    object-fit: cover;
+}
+
+.offer-info {
+    padding: 20px;
+}
+
+.offer-label {
+    display: inline-block;
+    background: var(--olive);
+    color: white;
+    padding: 6px 10px;
+    font-size: 11px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.offer-info h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.offer-info p {
+    font-size: 13px;
+    color: #796b60;
+    line-height: 1.7;
+}
+
+.offer-banner {
+    background: var(--coffee);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    margin-top: 40px;
+    border-radius: 12px;
+}
+
+.offer-banner h2 {
+    color: var(--gold);
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+/* GALLERY */
+
+.gallery {
+    background: var(--beige);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.gallery-item img {
+    height: 220px;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.gallery-caption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 20px 10px 12px;
+    background: linear-gradient(transparent,rgba(0,0,0,.85));
+    color: white;
+    font-weight: 700;
+}
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.94);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 3000;
+    padding: 20px;
+}
+
+.lightbox img {
+    max-width: 900px;
+    max-height: 85vh;
+    width: auto;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.lightbox button {
+    position: absolute;
+    top: 25px;
+    right: 30px;
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 35px;
+}
+
+/* TEAM */
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.team-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    text-align: center;
+    padding-bottom: 25px;
+    transition: .3s;
+}
+
+.team-card:hover {
+    transform: translateY(-8px);
+}
+
+.team-card img {
+    height: 260px;
+    object-fit: cover;
+}
+
+.team-card h3 {
+    margin-top: 20px;
+    font-size: 22px;
+}
+
+.team-card span {
+    color: var(--olive);
+    font-weight: 800;
+    font-size: 13px;
+}
+
+.team-card p {
+    padding: 12px 20px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #796b60;
+}
+
+/* WHY CHOOSE */
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.why-card {
+    background: var(--white);
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
+.why-card i {
+    font-size: 30px;
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+.why-card h3 {
+    font-size: 17px;
+}
+
+/* TESTIMONIALS */
+
+.testimonials {
+    background: var(--beige);
+}
+
+.review-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+
+.review-card {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.review-card .stars {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.review-card p {
+    line-height: 1.8;
+    color: #796b60;
+}
+
+.review-card h3 {
+    margin-top: 18px;
+}
+
+/* CONTACT */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-info {
+    background: var(--coffee);
+    color: white;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+.contact-info h3 {
+    color: var(--gold);
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.contact-item {
+    display: flex;
+    gap: 15px;
+    margin: 22px 0;
+    line-height: 1.7;
+}
+
+.contact-item i {
+    color: var(--gold);
+    font-size: 20px;
+}
+
+.contact-form {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.contact-form h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd0bf;
+    background: #fffdf8;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    font-family: inherit;
+}
+
+.contact-form textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+.form-note {
+    font-size: 11px;
+    color: #796b60;
+    margin-top: 12px;
+}
+
+/* FINAL BANNER */
+
+.final-banner {
+    background:
+    linear-gradient(rgba(62,39,35,.85),rgba(62,39,35,.85)),
+    url('https://images.unsplash.com/photo-1604719312566-8912e9c8a213?auto=format&fit=crop&w=1800&q=85') center/cover;
+    color: white;
+    text-align: center;
+}
+
+.final-banner h2 {
+    font-size: clamp(28px,5vw,45px);
+    color: var(--gold);
+    margin-bottom: 20px;
+}
+
+.final-banner p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--coffee);
+    color: #eee0cf;
+    padding: 65px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 35px;
+}
+
+.footer-column h3 {
+    color: var(--gold);
+    margin-bottom: 20px;
+}
+
+.footer-column p {
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column li {
+    margin: 12px 0;
+    font-size: 13px;
+}
+
+.footer-column a:hover {
+    color: var(--gold);
+}
+
+.socials {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.socials a {
+    background: var(--gold);
+    color: var(--coffee);
+    padding: 11px;
+    border-radius: 50%;
+}
+
+.copyright {
+    border-top: 1px solid #70564b;
+    text-align: center;
+    padding-top: 22px;
+    margin-top: 45px;
+    font-size: 12px;
+}
+
+/* FLOATING BUTTONS */
+
+.whatsapp {
+    position: fixed;
+    right: 22px;
+    bottom: 85px;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: #25D366;
+    color: white;
+    font-size: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    box-shadow: var(--shadow);
+}
+
+.back-top {
+    position: fixed;
+    bottom: 20px;
+    right: 22px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: var(--gold);
+    color: var(--coffee);
+    font-size: 20px;
+    display: none;
+    z-index: 999;
+}
+
+/* ANIMATIONS */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: .8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1050px) {
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(3,1fr);
+    }
+
+    .health-grid {
+        grid-template-columns: repeat(3,1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+
+@media(max-width:850px) {
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        width: 100%;
+        background: var(--white);
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        max-height: 75vh;
+        overflow-y: auto;
+        box-shadow: var(--shadow);
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .about-grid,
+    .health-intro,
+    .number-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-grid,
+    .offer-grid,
+    .team-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .number-content {
+        text-align: center;
+    }
+}
+
+@media(max-width:550px) {
+    .topbar {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .hero {
+        min-height: 570px;
+    }
+
+    .product-grid,
+    .feature-grid,
+    .offer-grid,
+    .stats-grid,
+    .gallery-grid,
+    .team-grid,
+    .why-grid,
+    .review-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .health-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .number-features {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+
+    .anniversary-badge {
+        width: 210px;
+        height: 210px;
+    }
+
+    .anniversary-badge strong {
+        font-size: 80px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+    <span><i class="fas fa-map-marker-alt"></i> Your Trusted Shopping Destination</span>
+    <span><i class="fas fa-heart"></i> Thank You for Your Trust and Support!</span>
+</div>
+
+<!-- NAVIGATION -->
+
+<header>
+<nav class="navbar">
+
+    <a href="#home" class="logo">
+        <i class="fas fa-cart-shopping"></i>
+        <div>
+            MINI D-MART
+            <small>YOUR EVERYDAY SHOPPING</small>
+        </div>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#medical">Medical</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#anniversary">25th Anniversary</a></li>
+        <li><a href="#numberone">Why No.1</a></li>
+        <li><a href="#statistics">Statistics</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+</nav>
+</header>
+
+<!-- ANNOUNCEMENT -->
+
+<div class="announcement">
+    <i class="fas fa-gift"></i>
+    EXCITING NEWS! MINI D-MART'S 25TH ANNIVERSARY CELEBRATION IS COMING SOON!
+</div>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <span>WELCOME TO MINI D-MART</span>
+
+        <h1>Your Everyday<br>Shopping Destination!</h1>
+
+        <p>
+            Discover quality groceries, fresh fruits, household essentials,
+            healthcare products and everyday needs at affordable prices.
+            We are committed to making every shopping experience special.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#products" class="btn">EXPLORE PRODUCTS</a>
+            <a href="#offers" class="btn btn-outline">VIEW SPECIAL OFFERS</a>
+            <a href="#contact" class="btn btn-outline">CONTACT US</a>
+        </div>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+
+<div class="container about-grid reveal">
+
+    <div class="about-image">
+        <img
+        src="https://images.unsplash.com/photo-1604719312566-8912e9c8a213?auto=format&fit=crop&w=900&q=85"
+        alt="Supermarket interior">
+        <div class="about-badge">
+            QUALITY<br>TRUST<br>VALUE
+        </div>
+    </div>
+
+    <div class="about-text">
+
+        <span>ABOUT OUR MART</span>
+
+        <h2>Welcome to the MINI D-MART Family</h2>
+
+        <p>
+            Mini D-Mart is your everyday shopping destination,
+            bringing groceries, fresh products, household essentials
+            and healthcare accessories together under one roof.
+        </p>
+
+        <p>
+            Our mission is to provide quality products, affordable
+            prices and friendly customer service while creating a
+            convenient shopping experience for every family.
+        </p>
+
+        <p>
+            We believe in building lasting relationships with our
+            customers through trust, quality and commitment.
+        </p>
+
+        <div class="about-points">
+            <div><i class="fas fa-check-circle"></i> Quality Products</div>
+            <div><i class="fas fa-check-circle"></i> Affordable Prices</div>
+            <div><i class="fas fa-check-circle"></i> Customer Care</div>
+            <div><i class="fas fa-check-circle"></i> Daily Essentials</div>
+        </div>
+
+        <br>
+        <a href="#contact" class="btn">KNOW MORE</a>
+
+    </div>
+
+</div>
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="section" id="products">
+
+<div class="container">
+
+    <div class="section-title">
+        <span>OUR PRODUCT COLLECTION</span>
+        <h2>Explore Our Product Categories</h2>
+        <p>Everything you need for your everyday life, conveniently available at Mini D-Mart.</p>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+</div>
+</section>
+
+<!-- MEDICAL PRODUCTS -->
+
+<section class="section health-section" id="medical">
+
+<div class="container">
+
+    <div class="section-title">
+        <span>HEALTHCARE ESSENTIALS</span>
+        <h2>Your Healthcare Essentials – All Under One Roof!</h2>
+        <p>Explore everyday healthcare, hygiene and first-aid essentials.</p>
+    </div>
+
+    <div class="health-intro reveal">
+
+        <div>
+            <h2>Care for Your Everyday Needs</h2>
+
+            <p>
+                Mini D-Mart brings selected everyday healthcare
+                essentials and personal hygiene products together
+                for your convenience.
+            </p>
+
+            <p>
+                From first-aid accessories to hygiene essentials,
+                explore useful everyday products in one convenient place.
+            </p>
+
+            <a href="#contact" class="btn">ENQUIRE NOW</a>
+        </div>
+
+        <img
+        src="https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format&fit=crop&w=900&q=85"
+        alt="Healthcare and medical essentials"
+        loading="lazy">
+
+    </div>
+
+    <div class="health-grid" id="healthGrid"></div>
+
+    <p class="demo-note">
+        Product availability may vary. Mini D-Mart does not provide medical consultations.
+    </p>
+
+</div>
+</section>
+
+<!-- FEATURES -->
+
+<section class="section feature-section">
+
+<div class="container">
+
+    <div class="section-title">
+        <span>OUR SPECIAL FEATURES</span>
+        <h2>Why Shopping With Us Feels Special</h2>
+    </div>
+
+    <div class="feature-grid">
+
+        <div class="feature-card reveal">
+            <i class="fas fa-award"></i>
+            <h3>Quality Products</h3>
+            <p>Everyday products selected with quality and customer satisfaction in mind.</p>
+        </div>
+
+        <div class="feature-card reveal">
+            <i class="fas fa-tags"></i>
+            <h3>Affordable Prices</h3>
+            <p>Enjoy convenient shopping with value-focused everyday products.</p>
+        </div>
+
+        <div class="feature-card reveal">
+            <i class="fas fa-leaf"></i>
+            <h3>Fresh Products</h3>
+            <p>Discover fresh grocery essentials for your household.</p>
+        </div>
+
+        <div class="feature-card reveal">
+            <i class="fas fa-handshake"></i>
+            <h3>Friendly Service</h3>
+            <p>We value every customer and believe in helpful service.</p>
+        </div>
+
+        <div class="feature-card reveal">
+            <i class="fas fa-kit-medical"></i>
+            <h3>Healthcare Essentials</h3>
+            <p>Find everyday hygiene and selected first-aid accessories.</p>
+        </div>
+
+        <div class="feature-card reveal">
+            <i class="fas fa-basket-shopping"></i>
+            <h3>Convenient Shopping</h3>
+            <p>Your daily shopping needs in one convenient destination.</p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- NUMBER ONE -->
+
+<section class="section number-one" id="numberone">
+
+<div class="container number-grid reveal">
+
+    <div class="number-badge">
+        <strong>1</strong>
+        <span>NO. 1 CHOICE</span>
+    </div>
+
+    <div class="number-content">
+
+        <h2>WHY MINI D-MART IS THE NO. 1 CHOICE!</h2>
+
+        <p>
+            Your trust makes us special. Experience quality,
+            value and convenience under one roof.
+            We work every day to make your shopping experience better.
+        </p>
+
+        <div class="number-features">
+
+            <div><i class="fas fa-check-circle"></i> Trusted Shopping Destination</div>
+            <div><i class="fas fa-check-circle"></i> Quality Products</div>
+            <div><i class="fas fa-check-circle"></i> Affordable Prices</div>
+            <div><i class="fas fa-check-circle"></i> Wide Product Collection</div>
+            <div><i class="fas fa-check-circle"></i> Fresh Grocery Products</div>
+            <div><i class="fas fa-check-circle"></i> Customer Satisfaction</div>
+            <div><i class="fas fa-check-circle"></i> Healthcare Essentials</div>
+            <div><i class="fas fa-check-circle"></i> Friendly Customer Service</div>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- STATISTICS -->
+
+<section class="section stats-section" id="statistics">
+
+<div class="container">
+
+    <div class="section-title">
+        <span>YOUR TRUST IS OUR SUCCESS</span>
+        <h2>Our Customer Growth</h2>
+        <p>Growing together with our valued customers every day!</p>
+    </div>
+
+    <div class="stats-grid" id="statsGrid"></div>
+
+    <p class="demo-note">
+        * Demonstration statistics only. Replace these figures with verified Mini D-Mart business records.
+    </p>
+
+</div>
+</section>
+
+<!-- ANNIVERSARY -->
+
+<section class="section anniversary" id="anniversary">
+
+<div class="container">
+
+    <div class="section-title">
+        <span>AN EXTRA SPECIAL MILESTONE</span>
+        <h2>Celebrating 25 Years of Trust, Love & Togetherness!</h2>
+    </div>
+
+    <div class="anniversary-badge">
+        <strong>25</strong>
+        <span>YEARS</span>
+        <small>OF TRUST & SERVICE</small>
+    </div>
+
+    <h2 style="color:var(--gold);font-size:clamp(25px,4vw,38px);">
+        OUR 25TH ANNIVERSARY CELEBRATION IS COMING SOON!
+    </h2>
+
+    <p class="anniversary-description">
+        An incredible journey of quality, affordable shopping
+        and customer relationships is approaching a special milestone.
+        Mini D-Mart is getting ready to celebrate 25 wonderful years
+        with our beloved customers!
+    </p>
+
+    <div class="anniversary-points">
+        <div><i class="fas fa-heart"></i> 25 Years of Customer Trust</div>
+        <div><i class="fas fa-star"></i> 25 Years of Quality Service</div>
+        <div><i class="fas fa-gift"></i> 25 Years of Affordable Shopping</div>
+        <div><i class="fas fa-users"></i> 25 Years of Happy Memories</div>
+    </div>
+
+    <div class="countdown" id="countdown">
+        <div><strong>--</strong><small>DAYS</small></div>
+        <div><strong>--</strong><small>HOURS</small></div>
+        <div><strong>--</strong><small>MINUTES</small></div>
+        <div><strong>--</strong><small>SECONDS</small></div>
+    </div>
+
+    <p style="color:var(--gold);font-weight:800;">
+        THANK YOU FOR BEING PART OF OUR JOURNEY!
+    </p>
+
+</div>
+</section>
+
+<!-- SPECIAL OFFERS -->
+
+<section class="section offers" id="offers">
+
+<div class="container">
+
+    <div class="section-title">
+        <span>EXCITING NEWS FOR OUR CUSTOMERS</span>
+        <h2>MEGA OFFERS ARE COMING TO MINI D-MART!</h2>
+        <p>
+            Celebrate with us – exciting offers, amazing savings
+            and special surprises are waiting for you!
+        </p>
+    </div>
+
+    <div class="offer-grid" id="offerGrid"></div>
+
+    <div class="offer-banner">
+        <h2>25 YEARS CELEBRATION – SPECIAL OFFERS COMING SOON!</h2>
+        <p>
+            More Products, More Savings! Big Celebration. Bigger Surprises!
+        </p>
+        <br>
+        <a href="#contact" class="btn">STAY CONNECTED</a>
+    </div>
+
+</div>
+</section>
+
+<!-- GALLERY -->
+
+<section class="section gallery" id="gallery">
+
+<div class="container">
+
+    <div class="section-title">
+        <span>OUR PHOTO COLLECTION</span>
+        <h2>Explore Mini D-Mart Gallery</h2>
+        <p>A glimpse of shopping, products and everyday experiences.</p>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid"></div>
+
+</div>
+</section>
+
+<!-- LIGHTBOX -->
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button onclick="closeLightbox()" aria-label="Close image">&times;</button>
+    <img id="lightboxImage" src="" alt="Gallery preview">
+</div>
+
+<!-- MANAGEMENT TEAM -->
+
+<section class="section" id="team">
+
+<div class="container">
+
+    <div class="section-title">
+        <span>MEET OUR PEOPLE</span>
+        <h2>Our Management & Team</h2>
+        <p>Meet the people working together to make your shopping experience special.</p>
+    </div>
+
+    <div class="team-grid" id="teamGrid"></div>
+
+</div>
+</section>
+
+<!-- WHY CUSTOMERS CHOOSE US -->
+
+<section class="section feature-section">
+
+<div class="container">
+
+    <div class="section-title">
+        <span>OUR COMMITMENT</span>
+        <h2>Why Customers Choose Mini D-Mart</h2>
+    </div>
+
+    <div class="why-grid">
+
+        <div class="why-card"><i class="fas fa-store"></i><h3>Trusted Local Mart</h3></div>
+        <div class="why-card"><i class="fas fa-award"></i><h3>Quality Products</h3></div>
+        <div class="why-card"><i class="fas fa-tags"></i><h3>Affordable Prices</h3></div>
+        <div class="why-card"><i class="fas fa-apple-whole"></i><h3>Fresh Grocery Items</h3></div>
+        <div class="why-card"><i class="fas fa-kit-medical"></i><h3>Healthcare Essentials</h3></div>
+        <div class="why-card"><i class="fas fa-user-friends"></i><h3>Friendly Staff</h3></div>
+        <div class="why-card"><i class="fas fa-smile"></i><h3>Customer Satisfaction</h3></div>
+        <div class="why-card"><i class="fas fa-shopping-basket"></i><h3>Convenient Shopping</h3></div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section class="section testimonials" id="testimonials">
+
+<div class="container">
+
+    <div class="section-title">
+        <span>CUSTOMER EXPERIENCES</span>
+        <h2>What Our Customers Say</h2>
+    </div>
+
+    <div class="review-grid" id="reviewGrid"></div>
+
+    <p class="demo-note">
+        * Sample testimonials for website demonstration. Replace with genuine customer reviews after obtaining permission.
+    </p>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="section" id="contact">
+
+<div class="container">
+
+    <div class="section-title">
+        <span>GET IN TOUCH</span>
+        <h2>Contact Mini D-Mart</h2>
+        <p>We would love to hear from you. Contact us for enquiries and information.</p>
+    </div>
+
+    <div class="contact-grid">
+
+        <div class="contact-info">
+
+            <h3>Mart Information</h3>
+
+            <div class="contact-item">
+                <i class="fas fa-store"></i>
+                <div>
+                    <strong>MINI D-MART</strong><br>
+                    Your Everyday Shopping Destination
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                    <strong>Address</strong><br>
+                    ADD YOUR COMPLETE MART ADDRESS HERE
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <div>
+                    <strong>Mobile Number</strong><br>
+                    +91 XXXXXXXXXX
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                    <strong>Email</strong><br>
+                    your-email@example.com
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <i class="fas fa-clock"></i>
+                <div>
+                    <strong>Business Hours</strong><br>
+                    Monday – Sunday<br>
+                    Add Your Opening and Closing Times
+                </div>
+            </div>
+
+            <a href="#" class="btn" id="callButton">
+                <i class="fas fa-phone"></i> CALL US
+            </a>
+
+            <a href="#" class="btn" id="whatsappContact">
+                <i class="fab fa-whatsapp"></i> WHATSAPP
+            </a>
+
+        </div>
+
+        <form class="contact-form" id="contactForm">
+
+            <h3>Send Us a Message</h3>
+
+            <input type="text" id="name" placeholder="Your Full Name" required>
+
+            <input type="tel" id="mobile" placeholder="Mobile Number" pattern="[0-9+ ]{10,15}" required>
+
+            <input type="email" id="email" placeholder="Email Address">
+
+            <input type="text" id="subject" placeholder="Subject" required>
+
+            <textarea id="message" placeholder="Write Your Message..." required></textarea>
+
+            <button type="submit" class="btn">
+                SEND MESSAGE <i class="fas fa-paper-plane"></i>
+            </button>
+
+            <p class="form-note">
+                This is a frontend demonstration form. A backend or form service
+                is required to deliver messages. The current form opens an email draft.
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+</section>
+
+<!-- PROMOTIONAL BANNER -->
+
+<section class="section final-banner">
+
+<div class="container">
+
+    <h2>25 YEARS OF TRUST – THE CELEBRATION IS COMING!</h2>
+
+    <p>
+        Thank you for being part of our journey. Get ready for exciting
+        anniversary celebrations, special offers and unforgettable
+        shopping experiences at Mini D-Mart!
+    </p>
+
+    <a href="#products" class="btn">EXPLORE MINI D-MART</a>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container">
+
+    <div class="footer-grid">
+
+        <div class="footer-column">
+
+            <a href="#home" class="logo" style="color:white;">
+                <i class="fas fa-cart-shopping"></i>
+                <div>
+                    MINI D-MART
+                    <small style="color:var(--gold);">YOUR EVERYDAY SHOPPING</small>
+                </div>
+            </a>
+
+            <br>
+
+            <p>
+                Your trusted everyday shopping destination.
+                Quality products, affordable prices and friendly
+                service – all under one roof.
+            </p>
+
+            <div class="socials">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+        </div>
+
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#team">Our Team</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Our Products</h3>
+            <ul>
+                <li><a href="#products">Groceries</a></li>
+                <li><a href="#products">Fruits & Vegetables</a></li>
+                <li><a href="#products">Dairy Products</a></li>
+                <li><a href="#products">Household Products</a></li>
+                <li><a href="#medical">Healthcare Essentials</a></li>
+                <li><a href="#offers">Special Offers</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Special Events</h3>
+            <ul>
+                <li><a href="#anniversary">25th Anniversary</a></li>
+                <li><a href="#offers">Mega Offers</a></li>
+                <li><a href="#statistics">Customer Growth</a></li>
+                <li><a href="#testimonials">Customer Reviews</a></li>
+                <li><a href="#numberone">Why No. 1</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 MINI D-MART. All Rights Reserved.
+        <br><br>
+        Designed with ❤️ for Mini D-Mart.
+    </div>
+
+</div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+
+<a href="#" class="whatsapp" id="floatingWhatsApp" aria-label="Contact on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<button class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<script>
+
+/* ==========================================
+   MINI D-MART WEBSITE CUSTOMIZATION SETTINGS
+   EDIT YOUR BUSINESS DETAILS HERE
+========================================== */
+
+const MART_CONFIG = {
+
+    name: "MINI D-MART",
+
+    // Replace with your real mobile number including country code.
+    phone: "91XXXXXXXXXX",
+
+    // Replace with your actual email.
+    email: "your-email@example.com",
+
+    // Enter your real anniversary date in YYYY-MM-DD format.
+    // Keep empty until the date is confirmed.
+    anniversaryDate: "",
+
+    // Replace these sample statistics with verified business records.
+    statistics: [
+        {
+            icon: "fa-users",
+            title: "Total Customers",
+            value: 25000,
+            suffix: "+",
+            display: "25,000+"
+        },
+        {
+            icon: "fa-user-group",
+            title: "Daily Customers",
+            value: 150,
+            suffix: "+",
+            display: "150+"
+        },
+        {
+            icon: "fa-calendar-days",
+            title: "Monthly Customers",
+            value: 4500,
+            suffix: "+",
+            display: "4,500+"
+        },
+        {
+            icon: "fa-chart-line",
+            title: "Yearly Customers",
+            value: 25000,
+            suffix: "+",
+            display: "25,000+"
+        },
+        {
+            icon: "fa-heart",
+            title: "Happy Customers",
+            value: 98,
+            suffix: "%",
+            display: "98%"
+        },
+        {
+            icon: "fa-basket-shopping",
+            title: "Products Sold",
+            value: 50000,
+            suffix: "+",
+            display: "50,000+"
+        }
+    ],
+
+    products: [
+        {
+            name: "Groceries",
+            description: "Everyday grocery essentials for your entire family.",
+            image: "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+            name: "Fruits & Vegetables",
+            description: "Fresh fruits and vegetables for everyday meals.",
+            image: "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+            name: "Dairy Products",
+            description: "Everyday dairy essentials for your household.",
+            image: "https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+            name: "Snacks & Biscuits",
+            description: "Enjoy delicious snacks and tasty treats.",
+            image: "https://images.unsplash.com/photo-1621939514649-280e2aa1f9a7?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+            name: "Cold Drinks",
+            description: "Refreshing beverages for every occasion.",
+            image: "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+            name: "Personal Care",
+            description: "Everyday personal care and hygiene products.",
+            image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+            name: "Household Products",
+            description: "Useful cleaning and household essentials.",
+            image: "https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+            name: "Stationery",
+            description: "School, office and everyday stationery items.",
+            image: "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+            name: "Kitchen Essentials",
+            description: "Useful products for your everyday kitchen.",
+            image: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+            name: "Daily Needs",
+            description: "Discover products for your daily household needs.",
+            image: "https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+            name: "Medical & Healthcare",
+            description: "Selected first-aid, hygiene and healthcare essentials.",
+            image: "https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format&fit=crop&w=700&q=80"
+        }
+    ],
+
+    healthcare: [
+        {name:"First Aid Kits",icon:"fa-kit-medical"},
+        {name:"Bandages",icon:"fa-bandage"},
+        {name:"Medical Cotton",icon:"fa-box"},
+        {name:"Medical Tape",icon:"fa-tape"},
+        {name:"Thermometers",icon:"fa-temperature-half"},
+        {name:"Hand Sanitizers",icon:"fa-pump-soap"},
+        {name:"Face Masks",icon:"fa-head-side-mask"},
+        {name:"Personal Hygiene",icon:"fa-hand-sparkles"},
+        {name:"Healthcare Accessories",icon:"fa-briefcase-medical"},
+        {name:"Wellness Essentials",icon:"fa-heart-pulse"}
+    ],
+
+    offers: [
+        {
+            title:"25th Anniversary Celebration",
+            label:"COMING SOON",
+            description:"Get ready for exciting anniversary offers and special customer surprises.",
+            image:"https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+            title:"Grocery Shopping Offers",
+            label:"UPCOMING",
+            description:"Amazing promotional opportunities on selected grocery essentials.",
+            image:"https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+            title:"Household Product Offers",
+            label:"UPCOMING",
+            description:"Stay connected for upcoming household product promotions.",
+            image:"https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+            title:"Personal Care Offers",
+            label:"COMING SOON",
+            description:"Special promotional announcements on selected personal care products.",
+            image:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+            title:"Snacks & Beverages",
+            label:"UPCOMING",
+            description:"Enjoy upcoming promotional surprises on selected snacks and drinks.",
+            image:"https://images.unsplash.com/photo-1621939514649-280e2aa1f9a7?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+            title:"Healthcare Essentials",
+            label:"COMING SOON",
+            description:"Watch for announcements about selected healthcare essentials.",
+            image:"https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+            title:"Family Shopping Specials",
+            label:"UPCOMING",
+            description:"Special shopping experiences and exciting family surprises.",
+            image:"https://images.unsplash.com/photo-1604719312566-8912e9c8a213?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+            title:"Customer Appreciation",
+            label:"COMING SOON",
+            description:"A special thank-you celebration for our valued customers.",
+            image:"https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=700&q=80"
+        }
+    ],
+
+    gallery: [
+        {
+            title:"Supermarket Interior",
+            image:"https://images.unsplash.com/photo-1604719312566-8912e9c8a213?auto=format&fit=crop&w=1000&q=85"
+        },
+        {
+            title:"Fresh Vegetables",
+            image:"https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1000&q=85"
+        },
+        {
+            title:"Grocery Collection",
+            image:"https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85"
+        },
+        {
+            title:"Dairy Products",
+            image:"https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&w=1000&q=85"
+        },
+        {
+            title:"Snacks Section",
+            image:"https://images.unsplash.com/photo-1621939514649-280e2aa1f9a7?auto=format&fit=crop&w=1000&q=85"
+        },
+        {
+            title:"Healthcare Essentials",
+            image:"https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format&fit=crop&w=1000&q=85"
+        },
+        {
+            title:"Shopping Experience",
+            image:"https://images.unsplash.com/photo-1543083477-4f785aeafaa9?auto=format&fit=crop&w=1000&q=85"
+        },
+        {
+            title:"Celebration",
+            image:"https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=1000&q=85"
+        },
+        {
+            title:"Product Display",
+            image:"https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=1000&q=85"
+        },
+        {
+            title:"Fresh Produce",
+            image:"https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85"
+        },
+        {
+            title:"Store Shelves",
+            image:"https://images.unsplash.com/photo-1608686207856-001b95cf60ca?auto=format&fit=crop&w=1000&q=85"
+        },
+        {
+            title:"Shopping Products",
+            image:"https://images.unsplash.com/photo-1543168256-418811576931?auto=format&fit=crop&w=1000&q=85"
+        }
+    ],
+
+    team: [
+        {
+            name:"Owner Name",
+            role:"Founder & Owner",
+            description:"Add the owner's biography, business experience and vision for Mini D-Mart.",
+            image:"https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+            name:"Manager Name",
+            role:"Mart Manager",
+            description:"Responsible for daily operations, staff management and customer service.",
+            image:"https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+            name:"Staff Member",
+            role:"Customer Service Team",
+            description:"Dedicated to providing helpful service and a pleasant shopping experience.",
+            image:"https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=700&q=80"
+        }
+    ],
+
+    testimonials: [
+        {
+            name:"Customer One",
+            text:"A convenient place for everyday shopping. I enjoy the variety of products available.",
+        },
+        {
+            name:"Customer Two",
+            text:"The shopping experience is comfortable and the staff are helpful.",
+        },
+        {
+            name:"Customer Three",
+            text:"A useful destination for household essentials and grocery shopping.",
+        },
+        {
+            name:"Customer Four",
+            text:"I appreciate the product variety and friendly customer service.",
+        }
+    ]
+};
+
+
+/* ==========================================
+   GENERATE PRODUCT CARDS
+========================================== */
+
+const productGrid = document.getElementById("productGrid");
+
+MART_CONFIG.products.forEach(product => {
+
+    productGrid.innerHTML += `
+        <div class="product-card reveal">
+            <img src="${product.image}" alt="${product.name}" loading="lazy">
+            <div class="product-info">
+                <h3>${product.name}</h3>
+                <p>${product.description}</p>
+                <a href="#contact" class="text-link">ENQUIRE NOW →</a>
+            </div>
+        </div>
+    `;
+
+});
+
+
+/* ==========================================
+   GENERATE HEALTHCARE CARDS
+========================================== */
+
+const healthGrid = document.getElementById("healthGrid");
+
+MART_CONFIG.healthcare.forEach(item => {
+
+    healthGrid.innerHTML += `
+        <div class="health-card reveal">
+            <i class="fas ${item.icon}"></i>
+            <h3>${item.name}</h3>
+        </div>
+    `;
+
+});
+
+
+/* ==========================================
+   GENERATE CUSTOMER STATISTICS
+========================================== */
+
+const statsGrid = document.getElementById("statsGrid");
+
+MART_CONFIG.statistics.forEach(stat => {
+
+    statsGrid.innerHTML += `
+        <div class="stat-card reveal">
+            <i class="fas ${stat.icon}"></i>
+            <h3 class="counter" data-value="${stat.value}" data-suffix="${stat.suffix}">0</h3>
+            <p>${stat.title}</p>
+        </div>
+    `;
+
+});
+
+
+/* ==========================================
+   GENERATE OFFERS
+========================================== */
+
+const offerGrid = document.getElementById("offerGrid");
+
+MART_CONFIG.offers.forEach(offer => {
+
+    offerGrid.innerHTML += `
+        <div class="offer-card reveal">
+            <img src="${offer.image}" alt="${offer.title}" loading="lazy">
+
+            <div class="offer-info">
+                <span class="offer-label">${offer.label}</span>
+                <h3>${offer.title}</h3>
+                <p>${offer.description}</p>
+                <br>
+                <a href="#contact" class="text-link">MORE INFORMATION →</a>
+            </div>
+        </div>
+    `;
+
+});
+
+
+/* ==========================================
+   GENERATE GALLERY
+========================================== */
+
+const galleryGrid = document.getElementById("galleryGrid");
+
+MART_CONFIG.gallery.forEach(item => {
+
+    galleryGrid.innerHTML += `
+        <div class="gallery-item reveal" onclick="openLightbox('${item.image}')">
+            <img src="${item.image}" alt="${item.title}" loading="lazy">
+            <div class="gallery-caption">${item.title}</div>
+        </div>
+    `;
+
+});
+
+
+/* ==========================================
+   GENERATE MANAGEMENT TEAM
+========================================== */
+
+const teamGrid = document.getElementById("teamGrid");
+
+MART_CONFIG.team.forEach(person => {
+
+    teamGrid.innerHTML += `
+        <div class="team-card reveal">
+            <img src="${person.image}" alt="${person.name}" loading="lazy">
+            <h3>${person.name}</h3>
+            <span>${person.role}</span>
+            <p>${person.description}</p>
+        </div>
+    `;
+
+});
+
+
+/* ==========================================
+   GENERATE TESTIMONIALS
+========================================== */
+
+const reviewGrid = document.getElementById("reviewGrid");
+
+MART_CONFIG.testimonials.forEach(review => {
+
+    reviewGrid.innerHTML += `
+        <div class="review-card reveal">
+            <div class="stars">
+                ★★★★★
+            </div>
+            <p>"${review.text}"</p>
+            <h3>${review.name}</h3>
+        </div>
+    `;
+
+});
+
+
+/* ==========================================
+   MOBILE NAVIGATION
+========================================== */
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+
+    navLinks.classList.toggle("show");
+
+    const icon = menuBtn.querySelector("i");
+
+    icon.classList.toggle("fa-bars");
+    icon.classList.toggle("fa-xmark");
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("show");
+
+        const icon = menuBtn.querySelector("i");
+        icon.classList.add("fa-bars");
+        icon.classList.remove("fa-xmark");
+    });
+
+});
+
+
+/* ==========================================
+   SCROLL ANIMATIONS
+========================================== */
+
+const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if(entry.isIntersecting) {
+
+            entry.target.classList.add("active");
+
+        }
+
+    });
+
+}, {threshold:0.12});
+
+function observeRevealElements() {
+
+    document.querySelectorAll(".reveal").forEach(element => {
+        observer.observe(element);
+    });
+
+}
+
+observeRevealElements();
+
+
+/* ==========================================
+   ANIMATED STATISTICS
+========================================== */
+
+let countersStarted = false;
+
+const statsObserver = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+        if(entry.isIntersecting && !countersStarted) {
+
+            countersStarted = true;
+
+            document.querySelectorAll(".counter").forEach(counter => {
+
+                const target = Number(counter.dataset.value);
+                const suffix = counter.dataset.suffix;
+
+                let current = 0;
+                const increment = Math.max(1, Math.ceil(target / 100));
+
+                const timer = setInterval(() => {
+
+                    current += increment;
+
+                    if(current >= target) {
+                        current = target;
+                        clearInterval(timer);
+                    }
+
+                    counter.textContent =
+                        current.toLocaleString("en-IN") + suffix;
+
+                }, 20);
+
+            });
+
+        }
+
+    });
+
+}, {threshold:.3});
+
+statsObserver.observe(document.getElementById("statistics"));
+
+
+/* ==========================================
+   ANNIVERSARY COUNTDOWN
+========================================== */
+
+function updateCountdown() {
+
+    const countdown = document.getElementById("countdown");
+
+    if(!MART_CONFIG.anniversaryDate) {
+
+        countdown.innerHTML = `
+            <div style="min-width:250px">
+                <strong>COMING SOON</strong>
+                <small>ANNIVERSARY CELEBRATION</small>
+            </div>
+        `;
+
+        return;
+
+    }
+
+    const target = new Date(MART_CONFIG.anniversaryDate + "T00:00:00").getTime();
+
+    if(Number.isNaN(target)) {
+        countdown.innerHTML = "<p>Please enter a valid anniversary date.</p>";
+        return;
+    }
+
+    const now = Date.now();
+    const distance = target - now;
+
+    if(distance <= 0) {
+        countdown.innerHTML = `
+            <div style="min-width:250px">
+                <strong>CELEBRATION TIME!</strong>
+                <small>HAPPY ANNIVERSARY</small>
+            </div>
+        `;
+        return;
+    }
+
+    const days = Math.floor(distance / (1000*60*60*24));
+    const hours = Math.floor((distance / (1000*60*60)) % 24);
+    const minutes = Math.floor((distance / (1000*60)) % 60);
+    const seconds = Math.floor((distance / 1000) % 60);
+
+    countdown.innerHTML = `
+        <div><strong>${days}</strong><small>DAYS</small></div>
+        <div><strong>${hours}</strong><small>HOURS</small></div>
+        <div><strong>${minutes}</strong><small>MINUTES</small></div>
+        <div><strong>${seconds}</strong><small>SECONDS</small></div>
+    `;
+
+}
+
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+
+/* ==========================================
+   GALLERY LIGHTBOX
+========================================== */
+
+function openLightbox(image) {
+
+    document.getElementById("lightboxImage").src = image;
+
+    document.getElementById("lightbox").style.display = "flex";
+
+    document.body.style.overflow = "hidden";
+
+}
+
+function closeLightbox() {
+
+    document.getElementById("lightbox").style.display = "none";
+
+    document.body.style.overflow = "auto";
+
+}
+
+document.getElementById("lightbox").addEventListener("click",function(event) {
+
+    if(event.target === this) {
+        closeLightbox();
+    }
+
+});
+
+document.addEventListener("keydown",function(event) {
+
+    if(event.key === "Escape") {
+        closeLightbox();
+    }
+
+});
+
+
+/* ==========================================
+   BACK TO TOP
+========================================== */
+
+const backTop = document.getElementById("backTop");
+
+window.addEventListener("scroll",() => {
+
+    if(window.scrollY > 400) {
+        backTop.style.display = "block";
+    } else {
+        backTop.style.display = "none";
+    }
+
+});
+
+backTop.addEventListener("click",() => {
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+
+});
+
+
+/* ==========================================
+   WHATSAPP AND CALL BUTTONS
+========================================== */
+
+const whatsappURL =
+    "https://wa.me/" + MART_CONFIG.phone +
+    "?text=" + encodeURIComponent(
+        "Hello Mini D-Mart! I would like to know more about your products and special offers."
+    );
+
+document.getElementById("floatingWhatsApp").href = whatsappURL;
+
+document.getElementById("whatsappContact").href = whatsappURL;
+
+document.getElementById("callButton").href =
+    "tel:+" + MART_CONFIG.phone;
+
+
+/* ==========================================
+   CONTACT FORM
+========================================== */
+
+document.getElementById("contactForm").addEventListener("submit",function(event) {
+
+    event.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const mobile = document.getElementById("mobile").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const subject = document.getElementById("subject").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    if(!name || !mobile || !subject || !message) {
+
+        alert("Please fill in all required fields.");
+        return;
+
+    }
+
+    if(!/^[0-9+ ]{10,15}$/.test(mobile)) {
+
+        alert("Please enter a valid mobile number.");
+        return;
+
+    }
+
+    const mailSubject = encodeURIComponent(subject);
+
+    const mailBody = encodeURIComponent(
+        "Name: " + name +
+        "\nMobile: " + mobile +
+        "\nEmail: " + email +
+        "\n\nMessage:\n" + message
+    );
+
+    if(MART_CONFIG.email === "your-email@example.com") {
+
+        alert("Please configure the actual business email address in MART_CONFIG before using this form.");
+
+        return;
+
+    }
+
+    window.location.href =
+        "mailto:" + MART_CONFIG.email +
+        "?subject=" + mailSubject +
+        "&body=" + mailBody;
+
+});
+
+
+/* ==========================================
+   IMAGE ERROR FALLBACK
+========================================== */
+
+document.addEventListener("error",function(event) {
+
+    if(event.target.tagName === "IMG") {
+
+        event.target.style.background = "#E8D8BE";
+        event.target.alt = "Image unavailable - replace image URL";
+
+    }
+
+},true);
+
+</script>
+
+</body>
+</html>
