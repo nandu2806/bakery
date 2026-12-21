@@ -1,0 +1,2417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MINI D-MART - Your Everyday Shopping Destination. Quality groceries, fresh products and affordable prices.">
+<meta name="theme-color" content="#3E2723">
+<title>MINI D-MART | Your Everyday Shopping Destination</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root{
+--cream:#F5EBD7;
+--brown:#795548;
+--dark:#3E2723;
+--gold:#C5A059;
+--green:#68764A;
+--beige:#E8D8BE;
+--white:#fff;
+--shadow:0 8px 25px rgba(62,39,35,.12);
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+
+body{
+font-family:'Poppins',sans-serif;
+background:var(--cream);
+color:var(--dark);
+overflow-x:hidden;
+}
+
+h1,h2,h3,h4{
+font-family:'Playfair Display',serif;
+}
+
+a{text-decoration:none;color:inherit}
+
+img{width:100%;display:block}
+
+button{font-family:inherit}
+
+section{padding:85px 8%}
+
+.container{max-width:1250px;margin:auto}
+
+.section-heading{
+text-align:center;
+margin-bottom:45px;
+}
+
+.section-heading h2{
+font-size:38px;
+margin-bottom:12px;
+}
+
+.section-heading h2 span{color:var(--gold)}
+
+.section-heading p{
+color:var(--brown);
+font-size:14px;
+}
+
+.section-label{
+display:inline-block;
+color:var(--green);
+font-size:12px;
+font-weight:700;
+letter-spacing:3px;
+margin-bottom:12px;
+text-transform:uppercase;
+}
+
+.btn{
+display:inline-block;
+padding:13px 25px;
+background:var(--gold);
+color:var(--dark);
+border:2px solid var(--gold);
+border-radius:5px;
+font-size:13px;
+font-weight:700;
+transition:.3s;
+cursor:pointer;
+}
+
+.btn:hover{
+background:var(--dark);
+color:white;
+border-color:var(--dark);
+transform:translateY(-3px);
+}
+
+.btn-outline{
+display:inline-block;
+padding:12px 24px;
+border:2px solid var(--gold);
+color:white;
+border-radius:5px;
+font-weight:600;
+font-size:13px;
+transition:.3s;
+}
+
+.btn-outline:hover{
+background:var(--gold);
+color:var(--dark);
+}
+
+header{
+position:sticky;
+top:0;
+z-index:1000;
+background:var(--dark);
+box-shadow:0 3px 15px #0003;
+}
+
+.navbar{
+max-width:1400px;
+margin:auto;
+padding:13px 6%;
+min-height:75px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+}
+
+.logo{
+font-family:'Playfair Display',serif;
+font-size:25px;
+font-weight:800;
+color:var(--gold);
+white-space:nowrap;
+}
+
+.logo i{margin-right:8px}
+
+.nav-links{
+display:flex;
+align-items:center;
+gap:19px;
+list-style:none;
+}
+
+.nav-links a{
+font-size:12px;
+font-weight:500;
+color:white;
+transition:.3s;
+}
+
+.nav-links a:hover{color:var(--gold)}
+
+.menu-toggle{
+display:none;
+font-size:25px;
+color:white;
+cursor:pointer;
+}
+
+.hero{
+min-height:680px;
+display:flex;
+align-items:center;
+padding:90px 9%;
+background:
+linear-gradient(90deg,rgba(35,20,12,.92),rgba(35,20,12,.42)),
+url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=2000&q=85') center/cover;
+color:white;
+}
+
+.hero-content{
+max-width:760px;
+animation:fadeUp 1s ease;
+}
+
+.hero-tag{
+display:inline-block;
+padding:9px 18px;
+border:1px solid var(--gold);
+color:var(--gold);
+border-radius:30px;
+font-size:12px;
+letter-spacing:2px;
+margin-bottom:22px;
+}
+
+.hero h1{
+font-size:65px;
+line-height:1.2;
+margin-bottom:20px;
+}
+
+.hero h1 span{color:var(--gold)}
+
+.hero p{
+font-size:15px;
+line-height:2;
+max-width:650px;
+color:#f2e8d9;
+margin-bottom:30px;
+}
+
+.hero-buttons{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.hero-info{
+display:flex;
+flex-wrap:wrap;
+gap:30px;
+margin-top:55px;
+}
+
+.hero-info div{
+border-left:3px solid var(--gold);
+padding-left:13px;
+}
+
+.hero-info strong{
+display:block;
+color:var(--gold);
+font-size:19px;
+}
+
+.hero-info small{font-size:11px;color:#eee}
+
+.about-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:55px;
+align-items:center;
+}
+
+.about-images{
+position:relative;
+padding:0 35px 35px 0;
+}
+
+.about-images img{
+height:420px;
+object-fit:cover;
+border-radius:12px;
+box-shadow:var(--shadow);
+}
+
+.about-badge{
+position:absolute;
+bottom:0;
+right:0;
+background:var(--gold);
+padding:25px;
+border-radius:10px;
+text-align:center;
+box-shadow:var(--shadow);
+}
+
+.about-badge strong{
+display:block;
+font-family:'Playfair Display',serif;
+font-size:35px;
+}
+
+.about-content h2{
+font-size:38px;
+margin-bottom:20px;
+}
+
+.about-content p{
+font-size:13px;
+line-height:2;
+color:#665047;
+margin-bottom:15px;
+}
+
+.about-points{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:13px;
+margin:25px 0;
+}
+
+.about-points div{
+padding:13px;
+background:var(--beige);
+border-radius:6px;
+font-size:12px;
+font-weight:600;
+}
+
+.about-points i{
+color:var(--green);
+margin-right:7px;
+}
+
+.mission-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+margin-top:25px;
+}
+
+.mission-card{
+padding:22px;
+background:var(--beige);
+border-radius:8px;
+}
+
+.mission-card i{
+font-size:25px;
+color:var(--gold);
+margin-bottom:12px;
+}
+
+.mission-card h3{margin-bottom:8px}
+
+.products-section{background:var(--beige)}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(5,1fr);
+gap:22px;
+}
+
+.product-card{
+background:var(--cream);
+border-radius:10px;
+overflow:hidden;
+box-shadow:var(--shadow);
+transition:.35s;
+}
+
+.product-card:hover{
+transform:translateY(-9px);
+}
+
+.product-card img{
+height:175px;
+object-fit:cover;
+transition:.5s;
+}
+
+.product-card:hover img{transform:scale(1.07)}
+
+.product-card-content{
+padding:17px;
+}
+
+.product-card h3{
+font-size:18px;
+margin-bottom:8px;
+}
+
+.product-card p{
+font-size:11px;
+line-height:1.8;
+color:var(--brown);
+margin-bottom:12px;
+}
+
+.product-card a{
+font-size:11px;
+font-weight:700;
+color:var(--green);
+}
+
+.product-card a:hover{color:var(--gold)}
+
+.features-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:23px;
+}
+
+.feature-card{
+padding:32px 23px;
+text-align:center;
+background:var(--beige);
+border-radius:10px;
+transition:.3s;
+}
+
+.feature-card:hover{
+background:var(--dark);
+color:white;
+transform:translateY(-7px);
+}
+
+.feature-card i{
+font-size:38px;
+color:var(--gold);
+margin-bottom:17px;
+}
+
+.feature-card h3{
+font-size:20px;
+margin-bottom:10px;
+}
+
+.feature-card p{
+font-size:12px;
+line-height:1.8;
+}
+
+/* NUMBER ONE SECTION */
+
+.number-one{
+background:var(--dark);
+color:white;
+position:relative;
+overflow:hidden;
+}
+
+.number-one::before{
+content:"1";
+position:absolute;
+right:5%;
+top:-100px;
+font-family:'Playfair Display',serif;
+font-size:500px;
+font-weight:800;
+color:#ffffff08;
+pointer-events:none;
+}
+
+.number-one .section-heading h2{color:white}
+.number-one .section-heading p{color:var(--beige)}
+
+.number-one-grid{
+display:grid;
+grid-template-columns:1fr 1.2fr;
+gap:55px;
+align-items:center;
+position:relative;
+z-index:1;
+}
+
+.number-one-image{
+position:relative;
+}
+
+.number-one-image img{
+height:470px;
+object-fit:cover;
+border-radius:12px;
+border:5px solid var(--gold);
+}
+
+.number-one-badge{
+position:absolute;
+top:-25px;
+left:-25px;
+height:125px;
+width:125px;
+border-radius:50%;
+background:var(--gold);
+color:var(--dark);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+box-shadow:0 10px 25px #0005;
+border:5px solid var(--cream);
+}
+
+.number-one-badge strong{
+font-size:52px;
+font-family:'Playfair Display',serif;
+line-height:1;
+}
+
+.number-one-badge span{
+font-size:10px;
+font-weight:800;
+letter-spacing:2px;
+}
+
+.number-one-content h3{
+font-size:35px;
+line-height:1.4;
+margin-bottom:15px;
+}
+
+.number-one-content h3 span{color:var(--gold)}
+
+.number-one-content>p{
+font-size:13px;
+line-height:2;
+color:var(--beige);
+margin-bottom:25px;
+}
+
+.number-features{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:18px;
+}
+
+.number-feature{
+display:flex;
+align-items:center;
+gap:12px;
+padding:15px;
+border:1px solid #c5a05955;
+border-radius:8px;
+transition:.3s;
+}
+
+.number-feature:hover{
+background:#c5a05922;
+transform:translateY(-4px);
+}
+
+.number-feature i{
+font-size:24px;
+color:var(--gold);
+}
+
+.number-feature h4{
+font-size:14px;
+margin-bottom:4px;
+}
+
+.number-feature p{
+font-size:10px;
+color:var(--beige);
+}
+
+.number-banner{
+position:relative;
+z-index:1;
+margin-top:65px;
+padding:35px;
+text-align:center;
+border:1px solid var(--gold);
+background:#c5a05915;
+border-radius:10px;
+}
+
+.number-banner h3{
+font-size:29px;
+color:var(--gold);
+margin-bottom:12px;
+}
+
+.number-banner p{
+font-size:12px;
+line-height:1.8;
+color:var(--beige);
+margin-bottom:20px;
+}
+
+/* STATISTICS */
+
+.statistics{
+background:
+linear-gradient(#3e2723ee,#3e2723ee),
+url('https://images.unsplash.com/photo-1604719312566-8912e9c8a213?auto=format&fit=crop&w=1800&q=80') center/cover fixed;
+color:white;
+}
+
+.statistics .section-heading h2{color:white}
+.statistics .section-heading p{color:var(--beige)}
+
+.stats-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:22px;
+}
+
+.stat-card{
+text-align:center;
+padding:32px 15px;
+border:1px solid #c5a05966;
+background:#ffffff12;
+border-radius:12px;
+backdrop-filter:blur(5px);
+transition:.3s;
+}
+
+.stat-card:hover{
+transform:translateY(-7px);
+background:#c5a05925;
+}
+
+.stat-card i{
+font-size:35px;
+color:var(--gold);
+margin-bottom:15px;
+}
+
+.stat-card h3{
+font-size:35px;
+color:var(--gold);
+margin-bottom:7px;
+}
+
+.stat-card p{
+font-size:12px;
+}
+
+.stats-note{
+text-align:center;
+font-size:10px;
+color:var(--beige);
+margin-top:25px;
+}
+
+/* GALLERY */
+
+.gallery-section{background:var(--beige)}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:16px;
+}
+
+.gallery-item{
+position:relative;
+height:230px;
+overflow:hidden;
+border-radius:9px;
+cursor:pointer;
+}
+
+.gallery-item img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:.5s;
+}
+
+.gallery-item:hover img{transform:scale(1.12)}
+
+.gallery-caption{
+position:absolute;
+bottom:0;
+left:0;
+width:100%;
+padding:30px 15px 15px;
+background:linear-gradient(transparent,#000c);
+color:white;
+font-size:13px;
+font-weight:600;
+}
+
+.gallery-item:hover .gallery-caption{color:var(--gold)}
+
+.lightbox{
+display:none;
+position:fixed;
+inset:0;
+background:#000e;
+z-index:3000;
+align-items:center;
+justify-content:center;
+padding:25px;
+}
+
+.lightbox img{
+max-width:90%;
+max-height:85vh;
+width:auto;
+border-radius:10px;
+object-fit:contain;
+}
+
+.lightbox-close{
+position:absolute;
+right:30px;
+top:20px;
+color:white;
+font-size:40px;
+cursor:pointer;
+}
+
+/* TEAM */
+
+.team-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.team-card{
+background:var(--beige);
+border-radius:12px;
+overflow:hidden;
+text-align:center;
+padding-bottom:25px;
+box-shadow:var(--shadow);
+transition:.3s;
+}
+
+.team-card:hover{transform:translateY(-8px)}
+
+.team-card img{
+height:290px;
+object-fit:cover;
+}
+
+.team-card h3{
+font-size:23px;
+margin-top:20px;
+}
+
+.team-card h4{
+font-family:'Poppins',sans-serif;
+font-size:12px;
+color:var(--green);
+margin:7px 0 12px;
+}
+
+.team-card p{
+font-size:11px;
+line-height:1.8;
+padding:0 22px;
+color:#665047;
+}
+
+/* WHY CHOOSE US */
+
+.why-section{
+background:var(--beige);
+}
+
+.why-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:18px;
+}
+
+.why-card{
+padding:25px 15px;
+background:var(--cream);
+text-align:center;
+border-radius:10px;
+transition:.3s;
+box-shadow:0 5px 15px #0001;
+}
+
+.why-card:hover{
+background:var(--dark);
+color:white;
+transform:translateY(-6px);
+}
+
+.why-card i{
+font-size:30px;
+color:var(--gold);
+margin-bottom:13px;
+}
+
+.why-card h3{font-size:17px}
+
+/* TESTIMONIALS */
+
+.testimonial-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:23px;
+}
+
+.review-card{
+padding:28px;
+background:var(--beige);
+border-left:5px solid var(--gold);
+border-radius:9px;
+}
+
+.review-top{
+display:flex;
+align-items:center;
+gap:15px;
+margin-bottom:15px;
+}
+
+.review-top img{
+height:55px;
+width:55px;
+border-radius:50%;
+object-fit:cover;
+}
+
+.review-top h3{font-size:18px}
+
+.stars{
+color:#d99a16;
+font-size:14px;
+margin-top:5px;
+}
+
+.review-card>p{
+font-size:12px;
+line-height:1.9;
+color:#665047;
+}
+
+.testimonial-note{
+text-align:center;
+font-size:10px;
+margin-top:20px;
+}
+
+/* CONTACT */
+
+.contact-section{background:var(--beige)}
+
+.contact-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+.contact-info{
+background:var(--dark);
+color:white;
+padding:35px;
+border-radius:10px;
+}
+
+.contact-info h3{
+font-size:27px;
+color:var(--gold);
+margin-bottom:25px;
+}
+
+.contact-info p{
+display:flex;
+align-items:flex-start;
+gap:13px;
+font-size:12px;
+line-height:1.9;
+margin:20px 0;
+}
+
+.contact-info i{
+color:var(--gold);
+font-size:17px;
+width:20px;
+margin-top:3px;
+}
+
+.contact-buttons{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+margin-top:25px;
+}
+
+.contact-form{
+background:var(--cream);
+padding:30px;
+border-radius:10px;
+}
+
+.contact-form h3{
+font-size:25px;
+margin-bottom:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+width:100%;
+padding:13px;
+margin-bottom:14px;
+border:1px solid #d1bfa4;
+border-radius:5px;
+font-family:inherit;
+font-size:12px;
+background:white;
+outline:none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+border-color:var(--gold);
+}
+
+.contact-form textarea{
+height:120px;
+resize:vertical;
+}
+
+.form-note{
+font-size:10px;
+line-height:1.7;
+margin-top:15px;
+color:var(--brown);
+}
+
+.map-container{
+margin-top:35px;
+border-radius:10px;
+overflow:hidden;
+height:280px;
+background:#ddd;
+}
+
+.map-container iframe{
+width:100%;
+height:100%;
+border:0;
+}
+
+/* PROMOTION */
+
+.promo-section{
+padding:85px 8%;
+text-align:center;
+color:white;
+background:
+linear-gradient(#3e2723dd,#3e2723dd),
+url('https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=1800&q=85') center/cover;
+}
+
+.promo-section h2{
+font-size:40px;
+color:var(--gold);
+margin-bottom:18px;
+}
+
+.promo-section p{
+font-size:14px;
+line-height:2;
+max-width:750px;
+margin:0 auto 25px;
+}
+
+/* FOOTER */
+
+footer{
+background:var(--dark);
+color:white;
+padding:60px 8% 20px;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:2fr 1fr 1fr 1fr;
+gap:35px;
+margin-bottom:40px;
+}
+
+.footer-grid h3{
+color:var(--gold);
+font-size:20px;
+margin-bottom:18px;
+}
+
+.footer-grid p,
+.footer-grid a{
+display:block;
+font-size:11px;
+line-height:2.3;
+color:var(--beige);
+}
+
+.footer-grid a:hover{color:var(--gold)}
+
+.social-icons{
+display:flex;
+gap:12px;
+margin-top:20px;
+}
+
+.social-icons a{
+width:37px;
+height:37px;
+background:var(--gold);
+color:var(--dark);
+border-radius:50%;
+display:grid;
+place-items:center;
+transition:.3s;
+}
+
+.social-icons a:hover{
+background:white;
+transform:translateY(-4px);
+}
+
+.copyright{
+text-align:center;
+border-top:1px solid #ffffff30;
+padding-top:20px;
+font-size:11px;
+color:var(--beige);
+line-height:2;
+}
+
+/* FLOATING BUTTONS */
+
+.whatsapp-btn{
+position:fixed;
+bottom:25px;
+left:25px;
+height:55px;
+width:55px;
+background:#25D366;
+color:white;
+display:grid;
+place-items:center;
+border-radius:50%;
+font-size:29px;
+z-index:1000;
+box-shadow:0 4px 15px #0004;
+}
+
+.top-btn{
+position:fixed;
+right:25px;
+bottom:25px;
+height:45px;
+width:45px;
+background:var(--gold);
+color:var(--dark);
+border:0;
+border-radius:50%;
+cursor:pointer;
+display:none;
+z-index:1000;
+font-size:17px;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(35px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+.reveal{
+opacity:0;
+transform:translateY(30px);
+transition:opacity .8s,transform .8s;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1150px){
+
+.nav-links{gap:12px}
+.nav-links a{font-size:10px}
+
+.product-grid{grid-template-columns:repeat(3,1fr)}
+
+.gallery-grid{grid-template-columns:repeat(3,1fr)}
+
+.why-grid{grid-template-columns:repeat(2,1fr)}
+}
+
+@media(max-width:850px){
+
+.menu-toggle{display:block}
+
+.nav-links{
+display:none;
+position:absolute;
+top:75px;
+left:0;
+width:100%;
+background:var(--dark);
+padding:25px 8%;
+flex-direction:column;
+align-items:flex-start;
+gap:20px;
+}
+
+.nav-links.show{display:flex}
+
+.nav-links a{font-size:13px}
+
+.hero{min-height:600px}
+
+.hero h1{font-size:48px}
+
+.about-grid,
+.number-one-grid,
+.contact-grid{grid-template-columns:1fr}
+
+.number-one-image{margin:20px}
+
+.footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+
+@media(max-width:600px){
+
+section{padding:65px 6%}
+
+.hero{
+min-height:580px;
+padding:70px 7%;
+}
+
+.hero h1{font-size:39px}
+
+.hero p{font-size:13px}
+
+.hero-info{gap:17px}
+
+.section-heading h2{font-size:29px}
+
+.about-content h2{font-size:30px}
+
+.about-images img{height:300px}
+
+.about-points{grid-template-columns:1fr}
+
+.mission-grid{grid-template-columns:1fr}
+
+.product-grid{grid-template-columns:repeat(2,1fr);gap:13px}
+
+.product-card img{height:130px}
+
+.product-card-content{padding:12px}
+
+.product-card h3{font-size:15px}
+
+.features-grid{grid-template-columns:1fr 1fr}
+
+.stats-grid{grid-template-columns:1fr 1fr}
+
+.stat-card{padding:22px 8px}
+
+.stat-card h3{font-size:25px}
+
+.gallery-grid{grid-template-columns:1fr 1fr}
+
+.gallery-item{height:170px}
+
+.team-grid{grid-template-columns:1fr 1fr}
+
+.team-card img{height:190px}
+
+.team-card h3{font-size:17px}
+
+.number-one-content h3{font-size:27px}
+
+.number-features{grid-template-columns:1fr}
+
+.number-one-image img{height:330px}
+
+.number-one-badge{
+height:95px;
+width:95px;
+}
+
+.number-one-badge strong{font-size:40px}
+
+.number-banner h3{font-size:22px}
+
+.why-grid{grid-template-columns:1fr 1fr}
+
+.why-card h3{font-size:14px}
+
+.testimonial-grid{grid-template-columns:1fr}
+
+.contact-info,.contact-form{padding:23px}
+
+.promo-section h2{font-size:29px}
+
+.footer-grid{grid-template-columns:1fr 1fr}
+}
+
+@media(max-width:380px){
+
+.product-grid,
+.features-grid,
+.stats-grid,
+.gallery-grid,
+.team-grid,
+.why-grid{grid-template-columns:1fr}
+
+.hero h1{font-size:33px}
+
+.footer-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+<nav class="navbar">
+
+<a href="#home" class="logo">
+<i class="fas fa-shopping-cart"></i> MINI D-MART
+</a>
+
+<div class="menu-toggle" id="menuToggle">
+<i class="fas fa-bars"></i>
+</div>
+
+<ul class="nav-links" id="navLinks">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#products">Products</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#numberone">Why No.1</a></li>
+<li><a href="#statistics">Statistics</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#team">Our Team</a></li>
+<li><a href="#testimonials">Reviews</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<div class="hero-tag">
+WELCOME TO YOUR LOCAL SUPERMARKET
+</div>
+
+<h1>WELCOME TO <span>MINI D-MART</span></h1>
+
+<p>
+Your Everyday Shopping Destination. Discover quality groceries,
+fresh products, household essentials and everyday needs at affordable
+prices. We are committed to providing an excellent shopping experience
+for every customer.
+</p>
+
+<div class="hero-buttons">
+<a href="#products" class="btn">Explore Products</a>
+<a href="#about" class="btn-outline">About Our Mart</a>
+<a href="#contact" class="btn-outline">Contact Us</a>
+</div>
+
+<div class="hero-info">
+<div>
+<strong>Quality</strong>
+<small>Products</small>
+</div>
+<div>
+<strong>Affordable</strong>
+<small>Prices</small>
+</div>
+<div>
+<strong>Customer</strong>
+<small>Satisfaction</small>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<div class="container about-grid reveal">
+
+<div class="about-images">
+<img src="https://images.unsplash.com/photo-1604719312566-8912e9c8a213?auto=format&fit=crop&w=1000&q=85" alt="Mini D-Mart supermarket interior">
+<div class="about-badge">
+<strong>2020</strong>
+<span>ESTABLISHED</span>
+</div>
+</div>
+
+<div class="about-content">
+
+<span class="section-label">GET TO KNOW US</span>
+
+<h2>Welcome to <span style="color:#C5A059">Mini D-Mart</span></h2>
+
+<p>
+Mini D-Mart is your trusted destination for everyday shopping.
+We provide a wide range of groceries, fresh products, household
+essentials and daily-use products.
+</p>
+
+<p>
+Our goal is to make shopping simple, convenient and affordable
+for every customer. We believe in quality products, friendly
+service and customer satisfaction.
+</p>
+
+<p><strong>Established:</strong> 2020</p>
+
+<div class="about-points">
+<div><i class="fas fa-check-circle"></i> Quality Products</div>
+<div><i class="fas fa-check-circle"></i> Affordable Prices</div>
+<div><i class="fas fa-check-circle"></i> Trusted Service</div>
+<div><i class="fas fa-check-circle"></i> Fresh Products</div>
+</div>
+
+<div class="mission-grid">
+
+<div class="mission-card">
+<i class="fas fa-bullseye"></i>
+<h3>Our Mission</h3>
+<p>To provide quality products and convenient shopping at affordable prices.</p>
+</div>
+
+<div class="mission-card">
+<i class="fas fa-eye"></i>
+<h3>Our Vision</h3>
+<p>To become a trusted and preferred shopping destination for every family.</p>
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products-section" id="products">
+
+<div class="section-heading">
+<span class="section-label">EXPLORE OUR STORE</span>
+<h2>Our <span>Product Categories</span></h2>
+<p>Everything you need under one roof.</p>
+</div>
+
+<div class="container product-grid">
+
+<div class="product-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=600&q=80" alt="Grocery products">
+<div class="product-card-content">
+<h3>Groceries</h3>
+<p>Everyday grocery and food essentials.</p>
+<a href="#contact">Explore Category →</a>
+</div>
+</div>
+
+<div class="product-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=600&q=80" alt="Fresh fruits and vegetables">
+<div class="product-card-content">
+<h3>Fruits & Vegetables</h3>
+<p>Fresh fruits and vegetables for your family.</p>
+<a href="#contact">Explore Category →</a>
+</div>
+</div>
+
+<div class="product-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&w=600&q=80" alt="Dairy products">
+<div class="product-card-content">
+<h3>Dairy Products</h3>
+<p>Milk, butter, cheese and dairy essentials.</p>
+<a href="#contact">Explore Category →</a>
+</div>
+</div>
+
+<div class="product-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1621939514649-280e2aa2f2e2?auto=format&fit=crop&w=600&q=80" alt="Snacks and biscuits">
+<div class="product-card-content">
+<h3>Snacks & Biscuits</h3>
+<p>Delicious snacks and biscuits for everyone.</p>
+<a href="#contact">Explore Category →</a>
+</div>
+</div>
+
+<div class="product-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1543255006-d6395b6f1171?auto=format&fit=crop&w=600&q=80" alt="Beverages">
+<div class="product-card-content">
+<h3>Cold Drinks</h3>
+<p>Refreshing beverages and drinks.</p>
+<a href="#contact">Explore Category →</a>
+</div>
+</div>
+
+<div class="product-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80" alt="Personal care products">
+<div class="product-card-content">
+<h3>Personal Care</h3>
+<p>Everyday personal care essentials.</p>
+<a href="#contact">Explore Category →</a>
+</div>
+</div>
+
+<div class="product-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=600&q=80" alt="Household products">
+<div class="product-card-content">
+<h3>Household Products</h3>
+<p>Useful products for your home.</p>
+<a href="#contact">Explore Category →</a>
+</div>
+</div>
+
+<div class="product-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=600&q=80" alt="Stationery items">
+<div class="product-card-content">
+<h3>Stationery</h3>
+<p>School and office supplies.</p>
+<a href="#contact">Explore Category →</a>
+</div>
+</div>
+
+<div class="product-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=600&q=80" alt="Kitchen essentials">
+<div class="product-card-content">
+<h3>Kitchen Essentials</h3>
+<p>Useful kitchen and cooking products.</p>
+<a href="#contact">Explore Category →</a>
+</div>
+</div>
+
+<div class="product-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1608686207856-001b95cf60ca?auto=format&fit=crop&w=600&q=80" alt="Daily shopping essentials">
+<div class="product-card-content">
+<h3>Daily Needs</h3>
+<p>Everything for everyday requirements.</p>
+<a href="#contact">Explore Category →</a>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- FEATURES -->
+
+<section id="features">
+
+<div class="section-heading">
+<span class="section-label">OUR SPECIALITIES</span>
+<h2>Our Special <span>Features</span></h2>
+<p>Making your everyday shopping better.</p>
+</div>
+
+<div class="container features-grid">
+
+<div class="feature-card">
+<i class="fas fa-award"></i>
+<h3>Quality Products</h3>
+<p>We focus on providing quality products for everyday needs.</p>
+</div>
+
+<div class="feature-card">
+<i class="fas fa-tags"></i>
+<h3>Affordable Prices</h3>
+<p>Enjoy convenient shopping at reasonable prices.</p>
+</div>
+
+<div class="feature-card">
+<i class="fas fa-leaf"></i>
+<h3>Fresh Products</h3>
+<p>Find fresh grocery products for your family.</p>
+</div>
+
+<div class="feature-card">
+<i class="fas fa-users"></i>
+<h3>Friendly Service</h3>
+<p>Our team is ready to help customers.</p>
+</div>
+
+<div class="feature-card">
+<i class="fas fa-shopping-basket"></i>
+<h3>Daily Essentials</h3>
+<p>Discover everyday essentials under one roof.</p>
+</div>
+
+<div class="feature-card">
+<i class="fas fa-store"></i>
+<h3>Convenient Shopping</h3>
+<p>Enjoy a comfortable and convenient shopping experience.</p>
+</div>
+
+</div>
+</section>
+
+<!-- NUMBER ONE SECTION -->
+
+<section class="number-one" id="numberone">
+
+<div class="section-heading">
+<span class="section-label" style="color:#C5A059">THE MINI D-MART EXPERIENCE</span>
+<h2>Why Mini D-Mart Is Your <span>No. 1 Choice!</span></h2>
+<p>Your Trust Makes Us Special – Quality, Value and Convenience Under One Roof.</p>
+</div>
+
+<div class="container number-one-grid">
+
+<div class="number-one-image">
+
+<img src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=1000&q=85" alt="Beautiful supermarket shopping shelves" loading="lazy">
+
+<div class="number-one-badge">
+<strong>1</strong>
+<span>YOUR CHOICE</span>
+</div>
+
+</div>
+
+<div class="number-one-content">
+
+<h3>SHOP SMART. SHOP BETTER. <span>SHOP AT MINI D-MART!</span></h3>
+
+<p>
+Discover a better everyday shopping experience at Mini D-Mart.
+From groceries and fresh products to household essentials,
+we bring your everyday shopping needs together in one convenient
+destination.
+</p>
+
+<div class="number-features">
+
+<div class="number-feature">
+<i class="fas fa-medal"></i>
+<div>
+<h4>Trusted Shopping</h4>
+<p>A welcoming local shopping destination.</p>
+</div>
+</div>
+
+<div class="number-feature">
+<i class="fas fa-tags"></i>
+<div>
+<h4>Affordable Prices</h4>
+<p>Everyday value for your family.</p>
+</div>
+</div>
+
+<div class="number-feature">
+<i class="fas fa-leaf"></i>
+<div>
+<h4>Quality Products</h4>
+<p>Products for everyday requirements.</p>
+</div>
+</div>
+
+<div class="number-feature">
+<i class="fas fa-boxes-stacked"></i>
+<div>
+<h4>Wide Collection</h4>
+<p>Different categories under one roof.</p>
+</div>
+</div>
+
+<div class="number-feature">
+<i class="fas fa-smile"></i>
+<div>
+<h4>Customer Satisfaction</h4>
+<p>We value every customer.</p>
+</div>
+</div>
+
+<div class="number-feature">
+<i class="fas fa-heart"></i>
+<div>
+<h4>Friendly Service</h4>
+<p>Helpful and welcoming staff.</p>
+</div>
+</div>
+
+<div class="number-feature">
+<i class="fas fa-shopping-cart"></i>
+<div>
+<h4>Easy Shopping</h4>
+<p>Convenience for everyday shopping.</p>
+</div>
+</div>
+
+<div class="number-feature">
+<i class="fas fa-home"></i>
+<div>
+<h4>Family Essentials</h4>
+<p>Products for your household.</p>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="container number-banner">
+<h3>SHOP SMART. SHOP BETTER. SHOP AT MINI D-MART!</h3>
+<p>
+From everyday groceries to household essentials, Mini D-Mart
+brings everything you need together in one convenient shopping destination.
+</p>
+<a href="#products" class="btn">EXPLORE OUR PRODUCTS</a>
+</div>
+
+</section>
+
+<!-- CUSTOMER STATISTICS -->
+
+<section class="statistics" id="statistics">
+
+<div class="section-heading">
+<span class="section-label" style="color:#C5A059">OUR ACHIEVEMENTS</span>
+<h2>Our Customer <span>Growth</span></h2>
+<p>Your Trust, Our Success – Growing Together Every Day!</p>
+</div>
+
+<div class="container stats-grid">
+
+<div class="stat-card">
+<i class="fas fa-users"></i>
+<h3 class="counter" data-target="25000" data-suffix="+">0</h3>
+<p>Total Customers</p>
+</div>
+
+<div class="stat-card">
+<i class="fas fa-user-check"></i>
+<h3 class="counter" data-target="150" data-suffix="+">0</h3>
+<p>Daily Customers</p>
+</div>
+
+<div class="stat-card">
+<i class="fas fa-calendar-alt"></i>
+<h3 class="counter" data-target="4500" data-suffix="+">0</h3>
+<p>Monthly Customers</p>
+</div>
+
+<div class="stat-card">
+<i class="fas fa-chart-line"></i>
+<h3 class="counter" data-target="25000" data-suffix="+">0</h3>
+<p>Yearly Customers</p>
+</div>
+
+<div class="stat-card">
+<i class="fas fa-heart"></i>
+<h3 class="counter" data-target="98" data-suffix="%">0</h3>
+<p>Happy Customers</p>
+</div>
+
+<div class="stat-card">
+<i class="fas fa-shopping-bag"></i>
+<h3 class="counter" data-target="50000" data-suffix="+">0</h3>
+<p>Total Products Sold</p>
+</div>
+
+</div>
+
+<p class="stats-note">
+Note: These are sample demonstration statistics. Replace them with verified business records before publishing.
+</p>
+
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery-section" id="gallery">
+
+<div class="section-heading">
+<span class="section-label">OUR STORE PHOTOGRAPHS</span>
+<h2>Our Photo <span>Gallery</span></h2>
+<p>Take a look at our supermarket and shopping experience.</p>
+</div>
+
+<div class="container gallery-grid">
+
+<div class="gallery-item">
+<img loading="lazy" src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=700&q=85" alt="Supermarket shelves">
+<div class="gallery-caption">Supermarket Shelves</div>
+</div>
+
+<div class="gallery-item">
+<img loading="lazy" src="https://images.unsplash.com/photo-1604719312566-8912e9c8a213?auto=format&fit=crop&w=700&q=85" alt="Supermarket interior">
+<div class="gallery-caption">Mart Interior</div>
+</div>
+
+<div class="gallery-item">
+<img loading="lazy" src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=700&q=85" alt="Fresh vegetables">
+<div class="gallery-caption">Fresh Vegetables</div>
+</div>
+
+<div class="gallery-item">
+<img loading="lazy" src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=700&q=85" alt="Grocery section">
+<div class="gallery-caption">Grocery Section</div>
+</div>
+
+<div class="gallery-item">
+<img loading="lazy" src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&w=700&q=85" alt="Dairy products">
+<div class="gallery-caption">Dairy Products</div>
+</div>
+
+<div class="gallery-item">
+<img loading="lazy" src="https://images.unsplash.com/photo-1621939514649-280e2aa2f2e2?auto=format&fit=crop&w=700&q=85" alt="Snacks">
+<div class="gallery-caption">Snacks and Biscuits</div>
+</div>
+
+<div class="gallery-item">
+<img loading="lazy" src="https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=700&q=85" alt="Shopping experience">
+<div class="gallery-caption">Shopping Experience</div>
+</div>
+
+<div class="gallery-item">
+<img loading="lazy" src="https://images.unsplash.com/photo-1543083477-4f785aeafaa9?auto=format&fit=crop&w=700&q=85" alt="Shopping bags">
+<div class="gallery-caption">Shopping Products</div>
+</div>
+
+<div class="gallery-item">
+<img loading="lazy" src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=85" alt="Kitchen essentials">
+<div class="gallery-caption">Kitchen Essentials</div>
+</div>
+
+<div class="gallery-item">
+<img loading="lazy" src="https://images.unsplash.com/photo-1608686207856-001b95cf60ca?auto=format&fit=crop&w=700&q=85" alt="Daily needs">
+<div class="gallery-caption">Daily Essentials</div>
+</div>
+
+</div>
+</section>
+
+<!-- LIGHTBOX -->
+
+<div class="lightbox" id="lightbox">
+<span class="lightbox-close" id="closeLightbox">&times;</span>
+<img src="" id="lightboxImg" alt="Gallery image preview">
+</div>
+
+<!-- MANAGEMENT TEAM -->
+
+<section id="team">
+
+<div class="section-heading">
+<span class="section-label">MEET OUR PEOPLE</span>
+<h2>Our Management <span>Team</span></h2>
+<p>The people behind Mini D-Mart.</p>
+</div>
+
+<div class="container team-grid">
+
+<div class="team-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=85" alt="Owner profile photograph">
+<h3>Owner Name</h3>
+<h4>FOUNDER & OWNER</h4>
+<p>
+The founder of Mini D-Mart, dedicated to providing quality products,
+affordable prices and an excellent shopping experience.
+</p>
+</div>
+
+<div class="team-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=85" alt="Manager profile photograph">
+<h3>Manager Name</h3>
+<h4>MART MANAGER</h4>
+<p>
+Responsible for daily store operations, staff management,
+product arrangements and customer satisfaction.
+</p>
+</div>
+
+<div class="team-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=85" alt="Staff profile photograph">
+<h3>Staff Member</h3>
+<h4>STORE STAFF</h4>
+<p>
+Dedicated to assisting customers, maintaining product displays
+and providing a friendly shopping experience.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section class="why-section">
+
+<div class="section-heading">
+<span class="section-label">YOUR TRUST IS OUR STRENGTH</span>
+<h2>Why Choose <span>Mini D-Mart?</span></h2>
+<p>Your trusted destination for everyday shopping.</p>
+</div>
+
+<div class="container why-grid">
+
+<div class="why-card">
+<i class="fas fa-store"></i>
+<h3>Trusted Store</h3>
+</div>
+
+<div class="why-card">
+<i class="fas fa-medal"></i>
+<h3>Quality Products</h3>
+</div>
+
+<div class="why-card">
+<i class="fas fa-wallet"></i>
+<h3>Affordable Prices</h3>
+</div>
+
+<div class="why-card">
+<i class="fas fa-carrot"></i>
+<h3>Fresh Groceries</h3>
+</div>
+
+<div class="why-card">
+<i class="fas fa-users"></i>
+<h3>Friendly Staff</h3>
+</div>
+
+<div class="why-card">
+<i class="fas fa-heart"></i>
+<h3>Customer Satisfaction</h3>
+</div>
+
+<div class="why-card">
+<i class="fas fa-shopping-cart"></i>
+<h3>Easy Shopping</h3>
+</div>
+
+<div class="why-card">
+<i class="fas fa-boxes-stacked"></i>
+<h3>Wide Product Range</h3>
+</div>
+
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section id="testimonials">
+
+<div class="section-heading">
+<span class="section-label">CUSTOMER FEEDBACK</span>
+<h2>Customer <span>Testimonials</span></h2>
+<p>Customer experiences and feedback.</p>
+</div>
+
+<div class="container testimonial-grid">
+
+<div class="review-card">
+<div class="review-top">
+<img loading="lazy" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150" alt="Customer portrait">
+<div>
+<h3>Customer Name 1</h3>
+<div class="stars">★★★★★</div>
+</div>
+</div>
+<p>
+"Mini D-Mart is a convenient place for everyday shopping.
+I can find most of my daily essentials here."
+</p>
+</div>
+
+<div class="review-card">
+<div class="review-top">
+<img loading="lazy" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150" alt="Customer portrait">
+<div>
+<h3>Customer Name 2</h3>
+<div class="stars">★★★★★</div>
+</div>
+</div>
+<p>
+"Good shopping experience, friendly staff and a nice selection
+of everyday products."
+</p>
+</div>
+
+<div class="review-card">
+<div class="review-top">
+<img loading="lazy" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150" alt="Customer portrait">
+<div>
+<h3>Customer Name 3</h3>
+<div class="stars">★★★★★</div>
+</div>
+</div>
+<p>
+"An excellent local supermarket for groceries and household
+essentials. Shopping is convenient."
+</p>
+</div>
+
+<div class="review-card">
+<div class="review-top">
+<img loading="lazy" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=150" alt="Customer portrait">
+<div>
+<h3>Customer Name 4</h3>
+<div class="stars">★★★★★</div>
+</div>
+</div>
+<p>
+"Convenient shopping and helpful customer service.
+I enjoy shopping here."
+</p>
+</div>
+
+</div>
+
+<p class="testimonial-note">
+Note: These are sample testimonials. Replace them with genuine customer reviews before publishing.
+</p>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact-section" id="contact">
+
+<div class="section-heading">
+<span class="section-label">GET IN TOUCH</span>
+<h2>Contact <span>Us</span></h2>
+<p>We are always happy to assist you.</p>
+</div>
+
+<div class="container contact-grid">
+
+<div class="contact-info">
+
+<h3>MINI D-MART INFORMATION</h3>
+
+<p>
+<i class="fas fa-store"></i>
+<span><strong>Mart Name:</strong> MINI D-MART</span>
+</p>
+
+<p>
+<i class="fas fa-map-marker-alt"></i>
+<span><strong>Address:</strong> Your Complete Mart Address, Village / City, District, Maharashtra, India - PIN Code.</span>
+</p>
+
+<p>
+<i class="fas fa-phone"></i>
+<span><strong>Mobile:</strong> +91 00000 00000</span>
+</p>
+
+<p>
+<i class="fab fa-whatsapp"></i>
+<span><strong>WhatsApp:</strong> +91 00000 00000</span>
+</p>
+
+<p>
+<i class="fas fa-envelope"></i>
+<span><strong>Email:</strong> minidmart@example.com</span>
+</p>
+
+<p>
+<i class="fas fa-clock"></i>
+<span><strong>Business Hours:</strong> Monday to Sunday, 9:00 AM – 9:00 PM</span>
+</p>
+
+<p>
+<i class="fas fa-calendar"></i>
+<span><strong>Weekly Holiday:</strong> Update Holiday Information</span>
+</p>
+
+<p>
+<i class="fas fa-user-tie"></i>
+<span><strong>Owner:</strong> Owner Name</span>
+</p>
+
+<p>
+<i class="fas fa-user"></i>
+<span><strong>Manager:</strong> Manager Name</span>
+</p>
+
+<div class="contact-buttons">
+
+<a href="tel:+910000000000" class="btn">
+<i class="fas fa-phone"></i> Call Now
+</a>
+
+<a href="https://wa.me/910000000000" target="_blank" rel="noopener" class="btn">
+<i class="fab fa-whatsapp"></i> WhatsApp
+</a>
+
+</div>
+
+</div>
+
+<!-- CONTACT FORM -->
+
+<div class="contact-form">
+
+<h3>Send Us a Message</h3>
+
+<form id="contactForm">
+
+<input type="text" id="name" placeholder="Your Full Name" required>
+
+<input type="tel" id="phone" placeholder="Mobile Number" required>
+
+<input type="email" id="email" placeholder="Email Address">
+
+<input type="text" id="subject" placeholder="Subject" required>
+
+<textarea id="message" placeholder="Write Your Message..." required></textarea>
+
+<button type="submit" class="btn">
+<i class="fas fa-paper-plane"></i> Submit Message
+</button>
+
+</form>
+
+<p class="form-note">
+This is a frontend demonstration form. Connect a backend or
+form service to receive actual customer messages.
+</p>
+
+</div>
+
+</div>
+
+<!-- MAP PLACEHOLDER -->
+
+<div class="container map-container">
+<iframe
+src="https://www.google.com/maps?q=Maharashtra,India&output=embed"
+loading="lazy"
+referrerpolicy="no-referrer-when-downgrade"
+title="Mini D-Mart map location">
+</iframe>
+</div>
+
+</section>
+
+<!-- PROMOTIONAL BANNER -->
+
+<section class="promo-section">
+
+<div class="container">
+
+<span class="section-label" style="color:#C5A059">WELCOME TO MINI D-MART</span>
+
+<h2>YOUR FAMILY'S TRUSTED SHOPPING DESTINATION!</h2>
+
+<p>
+Visit Mini D-Mart today and enjoy a convenient shopping experience
+with everyday essentials, quality products and friendly service.
+Everything you need is under one roof.
+</p>
+
+<a href="#contact" class="btn">
+VISIT OUR MART
+</a>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container footer-grid">
+
+<div>
+<h3><i class="fas fa-shopping-cart"></i> MINI D-MART</h3>
+
+<p>
+Your Everyday Shopping Destination. Quality products,
+affordable prices and friendly service for every customer.
+Visit Mini D-Mart for your everyday shopping needs.
+</p>
+
+<div class="social-icons">
+<a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+<a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+<a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+<a href="https://wa.me/910000000000" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+</div>
+</div>
+
+<div>
+<h3>Quick Links</h3>
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#products">Products</a>
+<a href="#numberone">Why No. 1</a>
+<a href="#gallery">Gallery</a>
+<a href="#team">Our Team</a>
+</div>
+
+<div>
+<h3>Product Categories</h3>
+<a href="#products">Groceries</a>
+<a href="#products">Fruits & Vegetables</a>
+<a href="#products">Dairy Products</a>
+<a href="#products">Snacks</a>
+<a href="#products">Household Products</a>
+<a href="#products">Daily Needs</a>
+</div>
+
+<div>
+<h3>Contact Information</h3>
+<p>Village / City</p>
+<p>District, Maharashtra, India</p>
+<p>+91 00000 00000</p>
+<p>minidmart@example.com</p>
+<p>Monday – Sunday</p>
+</div>
+
+</div>
+
+<div class="copyright">
+<p>© 2026 Mini D-Mart. All Rights Reserved.</p>
+<p>Your Everyday Shopping Destination.</p>
+</div>
+
+</footer>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+
+<a href="https://wa.me/910000000000"
+class="whatsapp-btn"
+target="_blank"
+rel="noopener"
+aria-label="Contact Mini D-Mart on WhatsApp">
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+<!-- BACK TO TOP -->
+
+<button class="top-btn" id="topBtn" aria-label="Back to top">
+<i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// ====================================
+// MOBILE NAVIGATION
+// ====================================
+
+const menuToggle=document.getElementById("menuToggle");
+const navLinks=document.getElementById("navLinks");
+
+menuToggle.addEventListener("click",()=>{
+
+navLinks.classList.toggle("show");
+
+const icon=menuToggle.querySelector("i");
+
+icon.classList.toggle("fa-bars");
+icon.classList.toggle("fa-xmark");
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(link=>{
+
+link.addEventListener("click",()=>{
+
+navLinks.classList.remove("show");
+
+menuToggle.querySelector("i").classList.add("fa-bars");
+menuToggle.querySelector("i").classList.remove("fa-xmark");
+
+});
+
+});
+
+// ====================================
+// SCROLL REVEAL ANIMATIONS
+// ====================================
+
+const revealElements=document.querySelectorAll(
+".reveal,.feature-card,.product-card,.stat-card,.team-card,.why-card,.review-card,.number-feature"
+);
+
+const revealObserver=new IntersectionObserver((entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add("active");
+
+revealObserver.unobserve(entry.target);
+
+}
+
+});
+
+},{threshold:0.12});
+
+revealElements.forEach(element=>{
+
+element.classList.add("reveal");
+revealObserver.observe(element);
+
+});
+
+// ====================================
+// CUSTOMER STATISTICS COUNTERS
+// ====================================
+
+const counters=document.querySelectorAll(".counter");
+
+const counterObserver=new IntersectionObserver((entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+const counter=entry.target;
+
+if(counter.dataset.started==="true")return;
+
+counter.dataset.started="true";
+
+const target=Number(counter.dataset.target);
+const suffix=counter.dataset.suffix || "";
+const duration=2000;
+const start=performance.now();
+
+function updateCounter(now){
+
+const progress=Math.min((now-start)/duration,1);
+
+const eased=1-Math.pow(1-progress,3);
+
+const value=Math.floor(target*eased);
+
+counter.textContent=value.toLocaleString("en-IN")+suffix;
+
+if(progress<1){
+
+requestAnimationFrame(updateCounter);
+
+}else{
+
+counter.textContent=target.toLocaleString("en-IN")+suffix;
+
+}
+
+}
+
+requestAnimationFrame(updateCounter);
+
+counterObserver.unobserve(counter);
+
+}
+
+});
+
+},{threshold:.5});
+
+counters.forEach(counter=>{
+
+counterObserver.observe(counter);
+
+});
+
+// ====================================
+// GALLERY LIGHTBOX
+// ====================================
+
+const galleryItems=document.querySelectorAll(".gallery-item img");
+
+const lightbox=document.getElementById("lightbox");
+
+const lightboxImg=document.getElementById("lightboxImg");
+
+const closeLightbox=document.getElementById("closeLightbox");
+
+galleryItems.forEach(img=>{
+
+img.addEventListener("click",()=>{
+
+lightbox.style.display="flex";
+
+lightboxImg.src=img.src;
+
+lightboxImg.alt=img.alt;
+
+document.body.style.overflow="hidden";
+
+});
+
+});
+
+function closeGallery(){
+
+lightbox.style.display="none";
+
+document.body.style.overflow="";
+
+}
+
+closeLightbox.addEventListener("click",closeGallery);
+
+lightbox.addEventListener("click",(event)=>{
+
+if(event.target===lightbox){
+
+closeGallery();
+
+}
+
+});
+
+document.addEventListener("keydown",(event)=>{
+
+if(event.key==="Escape"){
+
+closeGallery();
+
+}
+
+});
+
+// ====================================
+// BACK TO TOP BUTTON
+// ====================================
+
+const topBtn=document.getElementById("topBtn");
+
+window.addEventListener("scroll",()=>{
+
+if(window.scrollY>400){
+
+topBtn.style.display="block";
+
+}else{
+
+topBtn.style.display="none";
+
+}
+
+});
+
+topBtn.addEventListener("click",()=>{
+
+window.scrollTo({
+
+top:0,
+behavior:"smooth"
+
+});
+
+});
+
+// ====================================
+// CONTACT FORM VALIDATION
+// ====================================
+
+const contactForm=document.getElementById("contactForm");
+
+contactForm.addEventListener("submit",(event)=>{
+
+event.preventDefault();
+
+const name=document.getElementById("name").value.trim();
+
+const phone=document.getElementById("phone").value.trim();
+
+const email=document.getElementById("email").value.trim();
+
+const subject=document.getElementById("subject").value.trim();
+
+const message=document.getElementById("message").value.trim();
+
+if(!name || !phone || !subject || !message){
+
+alert("Please fill in all required fields.");
+
+return;
+
+}
+
+const phonePattern=/^[0-9+\-\s()]{7,15}$/;
+
+if(!phonePattern.test(phone)){
+
+alert("Please enter a valid mobile number.");
+
+return;
+
+}
+
+if(email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+
+alert("Please enter a valid email address.");
+
+return;
+
+}
+
+alert(
+"Thank you, "+name+"! Your form details have been validated. Message delivery requires backend integration."
+);
+
+contactForm.reset();
+
+});
+
+// ====================================
+// IMAGE FALLBACK
+// ====================================
+
+document.querySelectorAll("img").forEach(img=>{
+
+img.addEventListener("error",()=>{
+
+img.style.backgroundColor="#E8D8BE";
+
+img.style.objectFit="contain";
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
